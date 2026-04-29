@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rujal Dahal — QA Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <span class="nav-logo">RD<span class="dot">.</span></span>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#tools">Tools</a></li>
+        <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="grid-lines"></div>
+    </div>
+    <div class="hero-content">
+      <div class="badge reveal">Quality Assurance Engineer</div>
+      <h1 class="hero-title reveal delay-1">
+        I break things<br>
+        <em>so users don't</em>
+      </h1>
+      <p class="hero-sub reveal delay-2">
+        1+ years finding bugs before they find your users. Specializing in automation, API testing, and making developers slightly uncomfortable.
+      </p>
+      <div class="hero-actions reveal delay-3">
+        <a href="#projects" class="btn-primary">See My Work</a>
+        <a href="#contact" class="btn-ghost">Get In Touch</a>
+      </div>
+      <div class="hero-stats reveal delay-4">
+        <div class="stat">
+          <span class="stat-num">500+</span>
+          <span class="stat-label">Bugs Filed</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">12</span>
+          <span class="stat-label">Projects Shipped</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">98%</span>
+          <span class="stat-label">Test Coverage</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual reveal delay-2">
+      <div class="terminal">
+        <div class="terminal-bar">
+          <span class="tb r"></span><span class="tb y"></span><span class="tb g"></span>
+          <span class="terminal-title">test_runner.py</span>
+        </div>
+        <div class="terminal-body">
+          <div class="line"><span class="kw">def</span> <span class="fn">test_login_valid_user</span>():</div>
+          <div class="line indent"><span class="cm"># Arrange</span></div>
+          <div class="line indent">user = User(<span class="str">"demo@test.com"</span>)</div>
+          <div class="line indent"><span class="cm"># Act</span></div>
+          <div class="line indent">result = login(user)</div>
+          <div class="line indent"><span class="cm"># Assert</span></div>
+          <div class="line indent"><span class="kw">assert</span> result.status == <span class="num">200</span></div>
+          <div class="line indent"><span class="kw">assert</span> result.token <span class="kw">is not</span> <span class="kw">None</span></div>
+          <div class="line">&nbsp;</div>
+          <div class="line pass">✓ test_login_valid_user PASSED <span class="dim">(0.42s)</span></div>
+          <div class="line pass">✓ test_logout PASSED <span class="dim">(0.18s)</span></div>
+          <div class="line fail">✗ test_session_timeout FAILED</div>
+          <div class="line dim">  AssertionError: expected 401, got 200</div>
+          <div class="line">&nbsp;</div>
+          <div class="line summary">3 passed, 1 failed — <span class="dim">in 1.24s</span></div>
+          <div class="cursor-line"><span class="cursor">▋</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="section-label">About Me</p>
+          <h2 class="section-title">Quality is not an act,<br>it's a <em>habit</em></h2>
+          <p class="body-text">
+            I'm a QA Engineer who genuinely loves breaking things. My job is to think like a user, act like an attacker, and document like a lawyer. I bridge the gap between development and deployment by making sure software works — not just in ideal conditions, but in the weird, chaotic, real world.
+          </p>
+          <p class="body-text">
+            I believe great QA isn't about finding bugs — it's about preventing them from reaching production in the first place through smart test strategies and early feedback loops.
+          </p>
+          <div class="about-tags">
+            <span class="tag">Manual Testing</span>
+            <span class="tag">Test Automation</span>
+            <span class="tag">API Testing</span>
+            <span class="tag">Performance Testing</span>
+            <span class="tag">Bug Advocacy</span>
+          </div>
+        </div>
+        <div class="about-cards">
+          <div class="mini-card">
+            <div class="mini-icon">🔍</div>
+            <h4>Exploratory Testing</h4>
+            <p>Finding edge cases that scripted tests miss</p>
+          </div>
+          <div class="mini-card accent">
+            <div class="mini-icon">⚡</div>
+            <h4>Automation First</h4>
+            <p>If it runs twice, it should be automated</p>
+          </div>
+          <div class="mini-card">
+            <div class="mini-icon">📊</div>
+            <h4>Data-Driven</h4>
+            <p>Metrics-backed testing strategy</p>
+          </div>
+          <div class="mini-card">
+            <div class="mini-icon">🤝</div>
+            <h4>Team Player</h4>
+            <p>QA is a shared responsibility</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <p class="section-label center">Skills</p>
+      <h2 class="section-title center">What I bring to the table</h2>
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <div class="skill-header">
+            <span class="skill-icon">🧪</span>
+            <h3>Manual Testing</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <span>Test Case Design</span>
+              <div class="bar"><div class="bar-fill" style="--w:95%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <span>Exploratory Testing</span>
+              <div class="bar"><div class="bar-fill" style="--w:90%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <span>Regression Testing</span>
+              <div class="bar"><div class="bar-fill" style="--w:92%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <span>UAT</span>
+              <div class="bar"><div class="bar-fill" style="--w:85%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-header">
+            <span class="skill-icon">🤖</span>
+            <h3>Test Automation</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <span>Selenium WebDriver</span>
+              <div class="bar"><div class="bar-fill" style="--w:88%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <span>Cypress</span>
+              <div class="bar"><div class="bar-fill" style="--w:82%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <span>Pytest</span>
+              <div class="bar"><div class="bar-fill" style="--w:80%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <span>Playwright</span>
+              <div class="bar"><div class="bar-fill" style="--w:75%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-header">
+            <span class="skill-icon">🔗</span>
+            <h3>API Testing</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <span>Postman</span>
+              <div class="bar"><div class="bar-fill" style="--w:93%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <span>REST API Testing</span>
+              <div class="bar"><div class="bar-fill" style="--w:90%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <span>GraphQL Testing</span>
+              <div class="bar"><div class="bar-fill" style="--w:70%"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <span>Contract Testing</span>
+              <div class="bar"><div class="bar-fill" style="--w:65%"></div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="container">
+      <p class="section-label center">Projects</p>
+      <h2 class="section-title center">Real work, real impact</h2>
+      <div class="projects-grid">
+
+        <div class="project-card featured">
+          <div class="project-tag">Automation Framework</div>
+          <h3>E-Commerce Test Suite</h3>
+          <p>Built a full Selenium + Python automation framework for an e-commerce platform. Covers checkout flows, payment edge cases, inventory sync, and cross-browser compatibility.</p>
+          <div class="project-meta">
+            <div class="project-stats-row">
+              <span class="pstat">📋 120+ test cases</span>
+              <span class="pstat">🐛 43 bugs found</span>
+              <span class="pstat">⏱ 70% time saved</span>
+            </div>
+          </div>
+          <div class="project-stack">
+            <span>Python</span><span>Selenium</span><span>Pytest</span><span>HTML Reports</span>
+          </div>
+          <a href="#" class="project-link">View Test Cases →</a>
+        </div>
+
+        <div class="project-card">
+          <div class="project-tag">API Testing</div>
+          <h3>Banking API Validation</h3>
+          <p>Designed and executed comprehensive API test collections for a fintech REST API. Includes auth flows, transaction edge cases, and negative testing for error handling.</p>
+          <div class="project-stack">
+            <span>Postman</span><span>Newman</span><span>JavaScript</span>
+          </div>
+          <a href="#" class="project-link">View Collection →</a>
+        </div>
+
+        <div class="project-card">
+          <div class="project-tag">Performance Testing</div>
+          <h3>Load Testing — SaaS Dashboard</h3>
+          <p>Ran performance tests on a B2B SaaS platform. Identified memory leaks and slow queries under concurrent load, resulting in a 40% improvement in response time.</p>
+          <div class="project-stack">
+            <span>JMeter</span><span>Grafana</span><span>SQL</span>
+          </div>
+          <a href="#" class="project-link">View Report →</a>
+        </div>
+
+        <div class="project-card">
+          <div class="project-tag">Bug Report Showcase</div>
+          <h3>Critical Bug Hall of Fame</h3>
+          <p>A curated collection of my highest-severity bug reports — showcasing clear reproduction steps, environment details, and business impact documentation.</p>
+          <div class="project-stack">
+            <span>JIRA</span><span>Confluence</span><span>Loom</span>
+          </div>
+          <a href="#" class="project-link">View Reports →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLS -->
+  <section class="section section-alt" id="tools">
+    <div class="container">
+      <p class="section-label center">Toolbox</p>
+      <h2 class="section-title center">My testing arsenal</h2>
+      <div class="tools-grid">
+        <div class="tool-item"><span class="tool-name">Selenium</span><span class="tool-cat">Automation</span></div>
+        <div class="tool-item"><span class="tool-name">Cypress</span><span class="tool-cat">E2E Testing</span></div>
+        <div class="tool-item"><span class="tool-name">Playwright</span><span class="tool-cat">Automation</span></div>
+        <div class="tool-item"><span class="tool-name">Postman</span><span class="tool-cat">API Testing</span></div>
+        <div class="tool-item"><span class="tool-name">JMeter</span><span class="tool-cat">Performance</span></div>
+        <div class="tool-item"><span class="tool-name">JIRA</span><span class="tool-cat">Bug Tracking</span></div>
+        <div class="tool-item"><span class="tool-name">TestRail</span><span class="tool-cat">Test Management</span></div>
+        <div class="tool-item"><span class="tool-name">GitHub Actions</span><span class="tool-cat">CI/CD</span></div>
+        <div class="tool-item"><span class="tool-name">Python</span><span class="tool-cat">Scripting</span></div>
+        <div class="tool-item"><span class="tool-name">BrowserStack</span><span class="tool-cat">Cross-browser</span></div>
+        <div class="tool-item"><span class="tool-name">Allure</span><span class="tool-cat">Reporting</span></div>
+        <div class="tool-item"><span class="tool-name">Figma</span><span class="tool-cat">UI Reference</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="contact-inner">
+        <p class="section-label center">Contact</p>
+        <h2 class="section-title center">Let's build something <em>bug-free</em></h2>
+        <p class="contact-sub">Open to full-time roles, freelance projects, and interesting QA challenges.</p>
+        <div class="contact-links">
+          <a href="mailto:rujaldahal308@gmail.com" class="contact-btn">
+            <span class="contact-icon">✉</span>
+            rujaldahal308@gmail.com
+          </a>
+          <a href="https://www.linkedin.com/in/rujal-dahal-b1b65b170/" target="_blank" class="contact-btn">
+            <span class="contact-icon">in</span>
+            LinkedIn
+          </a>
+          <a href="https://github.com" target="_blank" class="contact-btn">
+            <span class="contact-icon">&lt;/&gt;</span>
+            GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <span>© 2025 Rujal Dahal · QA Engineer</span>
+      <span>Built with care (and thoroughly tested)</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
